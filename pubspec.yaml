@@ -1,0 +1,51 @@
+name: mi_app_final
+description: Proyecto final Ministerio de Medio Ambiente
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  
+  # Peticiones HTTP
+  http: ^0.13.6
+  
+  # Almacenamiento seguro para el token
+  flutter_secure_storage: ^8.1.0
+  
+  # Selección de imágenes
+  image_picker: ^0.8.9
+  
+  # Mapas
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.2
+  
+  # Provider para estado
+  provider: ^6.1.2
+
+  # Localización GPS
+  geolocator: ^14.0.2
+
+  # Abrir enlaces
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/slider1.jpg
+    - assets/slider2.jpg
+    - assets/slider3.jpg
+    - assets/equipo/
+    - assets/logo_ministerio.png
